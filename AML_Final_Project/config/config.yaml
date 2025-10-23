@@ -1,0 +1,21 @@
+data:
+  train_path: "data/train.csv"
+  test_path: "data/test.csv"
+
+models:
+  logistic_regression:
+    C: 1.0
+    max_iter: 100
+  
+  decision_tree:
+    max_depth: 5
+    min_samples_split: 2
+
+  random_forest:
+    n_estimators: 100
+    max_depth: 10
+
+training:
+  test_size: 0.2
+  random_state: 42
+  cross_val_folds: 5
